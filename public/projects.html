@@ -3,121 +3,29 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Projects — Mychelle Hale</title>
-<meta name="description" content="Data science and ML projects by Mychelle Hale: predictive modeling, explainability, and AI governance." />
+<title>Projects | Mychelle Hale</title>
+<meta name="description" content="What Mychelle Hale is building now, plus earlier data science projects." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://mychellehale.com/projects" />
-<meta property="og:title" content="Projects — Mychelle Hale" />
-<meta property="og:description" content="Data science and ML projects by Mychelle Hale: predictive modeling, explainability, and AI governance." />
+<meta property="og:title" content="Projects | Mychelle Hale" />
+<meta property="og:description" content="What Mychelle Hale is building now, plus earlier data science projects." />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="Projects — Mychelle Hale" />
-<meta name="twitter:description" content="Data science and ML projects by Mychelle Hale: predictive modeling, explainability, and AI governance." />
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%231a0e05'/><text y='75' x='50' text-anchor='middle' font-size='65' font-family='Georgia,serif' fill='%23d4c2ec'>M</text></svg>" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,300;1,9..144,400;1,9..144,600;1,9..144,900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<meta name="twitter:title" content="Projects | Mychelle Hale" />
+<meta name="twitter:description" content="What Mychelle Hale is building now, plus earlier data science projects." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23c2185b'/><path d='M0 21q9-7 17-2t15-1v14H0z' fill='%23fde6ee'/></svg>" />
 <link rel="stylesheet" href="/style.css" />
 </head>
 <body>
-
-<nav>
-  <a href="/" class="nav-logo">Mychelle <span>Hale</span></a>
-  <ul class="nav-links">
-    <li><a href="/about">About</a></li>
-    <li><a href="/projects">Projects</a></li>
-    <li><a href="/speaking">Speaking</a></li>
-    <li><a href="/contact">Contact</a></li>
-  </ul>
-</nav>
-
-<section id="projects">
-  <div class="section-label">Projects</div>
-  <h2 class="section-title">Side projects, <em>mostly recent.</em></h2>
-
-  <div class="projects-list">
-
-    <a href="https://github.com/mychellehale/fires-to-fraud-gnn" target="_blank" rel="noopener" class="project-row reveal">
-      <div class="proj-num">/01</div>
-      <div>
-        <div class="proj-title">Does the published model <em>generalize</em>?</div>
-        <div class="proj-tags">
-          <span class="proj-tag">Graph Neural Networks</span>
-          <span class="proj-tag">Spatial Holdout</span>
-          <span class="proj-tag">PyTorch Geometric</span>
-        </div>
-      </div>
-      <div class="proj-desc">
-        Rebuilt my master's thesis regression model as a Graph Attention Network on the full 49K-observation NASA satellite dataset. On a true 20% spatial holdout, the GAT held R² 0.32 while the thesis's best baseline (GWR) collapsed to R² -85, because its original score came from leave-one-out CV that never tested new locations.
-        <div class="proj-finding done">GAT R² 0.32 on spatial holdout. GWR R² -85 on the same holdout.</div>
-      </div>
-      <div class="proj-arrow">→</div>
-    </a>
-
-    <a href="https://github.com/mychellehale/creditlens" target="_blank" rel="noopener" class="project-row reveal">
-      <div class="proj-num">/02</div>
-      <div>
-        <div class="proj-title">Who actually <em>defaults</em>?</div>
-        <div class="proj-tags">
-          <span class="proj-tag">CatBoost</span>
-          <span class="proj-tag">SHAP</span>
-          <span class="proj-tag">AI Governance</span>
-        </div>
-      </div>
-      <div class="proj-desc">
-        CatBoost vs. XGBoost vs. LightGBM on UCI Credit Card Default data, optimized for recall on the minority class. SHAP explainability and EU AI Act compliance documentation built in.
-        <div class="proj-finding done">Recent payment status dominates. Demographics contribute almost nothing.</div>
-      </div>
-      <div class="proj-arrow">→</div>
-    </a>
-
-    <a href="https://github.com/mychellehale/fintech-ab-experiment" target="_blank" rel="noopener" class="project-row reveal">
-      <div class="proj-num">/03</div>
-      <div>
-        <div class="proj-title">Should you <em>call</em> this customer?</div>
-        <div class="proj-tags">
-          <span class="proj-tag">Covariate Adjustment</span>
-          <span class="proj-tag">Observational Study</span>
-          <span class="proj-tag">Power Analysis</span>
-        </div>
-      </div>
-      <div class="proj-desc">
-        Most marketing analytics measures who converted, not whether prior contact made the difference. Prior contact is associated with higher conversion on the UCI Bank Marketing dataset. The association holds after adjusting for measured covariates, with segmentation and SHAP explainability.
-        <div class="proj-finding done">Prior contact associated with 2.5x higher conversion; holds after covariate adjustment</div>
-      </div>
-      <div class="proj-arrow">→</div>
-    </a>
-
-    <a href="https://github.com/mychellehale/Capstone-Thesis/" target="_blank" rel="noopener" class="project-row reveal">
-      <div class="proj-num">/04</div>
-      <div>
-        <div class="proj-title">Should you swing on a <em>2-0 count?</em></div>
-        <div class="proj-tags">
-          <span class="proj-tag">Markov Chains</span>
-          <span class="proj-tag">Sabermetrics</span>
-          <span class="proj-tag">MLB</span>
-        </div>
-      </div>
-      <div class="proj-desc">
-        A softball coach told me my whole life not to swing on a 2-0 count. Capstone thesis project using Markov Chains on MLB data to test whether he was right. He was. This is also how I ended up in data science.
-        <div class="proj-finding done">He was right. The Markov chains agreed. CLU · 2016–2017</div>
-      </div>
-      <div class="proj-arrow">→</div>
-    </a>
-
-  </div>
-</section>
-
-<script>
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => entry.target.classList.add('in'), i * 80);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-</script>
-
+<a class="skip-link" href="#main">Skip to content</a>
+<nav aria-label="Main"><a href="/" class="home">Mychelle Hale</a><ul><li><a href="/about">About</a></li><li><a href="/projects" aria-current="page">Projects</a></li><li><a href="/speaking">Speaking</a></li><li><a href="/travel">Travel</a></li><li><a href="/contact">Contact</a></li></ul></nav>
+<main id="main" tabindex="-1" class="p-projects">
+<header class="plain"><h1>Projects</h1></header>
+<section class="cases"><article><h2>Where does wildfire pollution end up?</h2><div><p class="find">Fires and lightning help form PAN, a pollutant that can travel far from where it started.</p><p>For my master's thesis, I used NASA satellite data to predict where PAN would show up across the US. My computer could only handle 6% of the data.</p><p>I've rebuilt the model to use all 49,000 observations. Next, I'm testing whether it works in places it hasn't seen, against the original and a simple average. I'll post the results here, whichever one wins.</p><p class="tags">Graph Neural Networks, NASA satellite data, In progress</p><a href="https://github.com/mychellehale/fires-to-fraud-gnn" target="_blank" rel="noopener">See it on GitHub<span class="sr-only"> (opens in a new tab)</span></a></div></article></section>
+<section class="cases earlier"><h2>Earlier projects</h2><article><h3>Who actually defaults?</h3><div><p class="find">Recent payment status dominates. Demographics contribute almost nothing.</p><p>CatBoost vs. XGBoost vs. LightGBM on UCI Credit Card Default data, optimized for recall on the minority class. SHAP explainability and EU AI Act compliance documentation built in.</p><p class="tags">CatBoost, SHAP, AI Governance</p><a href="https://github.com/mychellehale/creditlens" target="_blank" rel="noopener">See it on GitHub<span class="sr-only"> (opens in a new tab)</span></a></div></article><article><h3>Should you call this customer?</h3><div><p class="find">Prior contact associated with 2.5x higher conversion; holds after covariate adjustment</p><p>Most marketing analytics measures who converted, not whether prior contact made the difference. Prior contact is associated with higher conversion on the UCI Bank Marketing dataset. The association holds after adjusting for measured covariates, with segmentation and SHAP explainability.</p><p class="tags">Covariate Adjustment, Observational Study, Power Analysis</p><a href="https://github.com/mychellehale/fintech-ab-experiment" target="_blank" rel="noopener">See it on GitHub<span class="sr-only"> (opens in a new tab)</span></a></div></article></section>
+</main>
+<footer class="site-foot">
+  <span>© 2026 Mychelle Hale. Please don't use the photos without permission.</span>
+  <a href="/legal">Privacy and terms</a>
+</footer>
 </body>
 </html>

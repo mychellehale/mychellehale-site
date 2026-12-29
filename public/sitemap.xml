@@ -21,8 +21,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mychellehale.com/travel</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://mychellehale.com/contact</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://mychellehale.com/legal</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.2</priority>
   </url>
 </urlset>

@@ -2,3 +2,6 @@
 *.swp
 *.tmp
 node_modules/
+
+# Original photos stay out of the repo (public/photos holds the cleaned copies)
+/photos/
